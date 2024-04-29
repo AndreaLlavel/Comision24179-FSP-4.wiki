@@ -9,3 +9,5 @@ Se creo el milestone, que seria el tiempo de entrega:
 ![Captura de pantalla (343)](https://github.com/AndreaLlavel/Comision24179-FSP-4/assets/112596102/e8e72059-42e3-46ff-8f2f-06ccd2609c33)
 
 Y así se va a ir completando y asignando tareas en nuestro proyecto
+
+![Captura de pantalla (346)](https://github.com/AndreaLlavel/Comision24179-FSP-4/assets/112596102/305702bb-4dec-4486-a386-7b279cb458bd)
