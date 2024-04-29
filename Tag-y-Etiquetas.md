@@ -1,6 +1,7 @@
 Creando tag en github
 
-![Captura de pantalla (350)](https://github.com/AndreaLlavel/Comision24179-FSP-4/assets/112596102/b55765a3-1de4-49f9-baf4-d633dafc7560)
+![Captura de pantalla (348)](https://github.com/AndreaLlavel/Comision24179-FSP-4/assets/112596102/8a55945a-9b51-402a-afbf-2c4edb39d7c9)
+
 
 
 
