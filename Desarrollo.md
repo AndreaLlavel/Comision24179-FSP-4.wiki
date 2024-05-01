@@ -11,3 +11,7 @@ Se creo el milestone, que seria el tiempo de entrega:
 Y así se va a ir completando y asignando tareas en nuestro proyecto
 
 ![Captura de pantalla (346)](https://github.com/AndreaLlavel/Comision24179-FSP-4/assets/112596102/305702bb-4dec-4486-a386-7b279cb458bd)
+
+Asignación de tareas al Compañero de equipo y proyecto:
+Gonzalo Cristaldo
+![Captura de pantalla (353)](https://github.com/AndreaLlavel/Comision24179-FSP-4/assets/112596102/c5750eb3-6c5a-4743-947e-65d2ed7bf5bf)
