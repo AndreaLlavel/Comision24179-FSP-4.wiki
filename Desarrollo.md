@@ -14,4 +14,10 @@ Y así se va a ir completando y asignando tareas en nuestro proyecto
 
 Asignación de tareas al Compañero de equipo y proyecto:
 Gonzalo Cristaldo
+
 ![Captura de pantalla (353)](https://github.com/AndreaLlavel/Comision24179-FSP-4/assets/112596102/c5750eb3-6c5a-4743-947e-65d2ed7bf5bf)
+
+Fabrizio Andreoli
+
+![Captura de pantalla (354)](https://github.com/AndreaLlavel/Comision24179-FSP-4/assets/112596102/a0756f5e-c9cd-4a76-ae5c-2258d9fc3f59)
+
