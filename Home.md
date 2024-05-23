@@ -14,3 +14,8 @@ Tareas entregadas por Andrea Llavel/ Gonzalo Cristaldo. Dia 15/5/2024.
 Trabajo del Equipo 4, hasta el momento:
 
 ![Captura de pantalla (428)](https://github.com/AndreaLlavel/Comision24179-FSP-4/assets/112596102/92a4ae3d-f882-4fbb-9e9a-2f2dc6eb8666)
+
+Últimos cambios, para mostrar 
+
+![Captura de pantalla (460)](https://github.com/AndreaLlavel/Comision24179-FSP-4/assets/112596102/607607cb-7f1c-481c-a891-0b11192741de)
+
